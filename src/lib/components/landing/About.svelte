@@ -1,35 +1,19 @@
 <script lang="ts">
-    const menuItem = [
-        {
-            id: 1,
-            name: "Social",
-            href: "https://xyz",
-        },
-        {
-            id: 1,
-            name: "Social",
-            href: "https://xyz",
-        },
-        {
-            id: 1,
-            name: "Social",
-            href: "https://xyz",
-        },
-        {
-            id: 1,
-            name: "Social",
-            href: "https://xyz",
-        },
-    ]
+
 </script>
 
-    <nav id="redirect-section" class="flex text-light p-8 bg-dark  items-center justify-between w-full p-3 opacity-0 lg:opacity-100">
-        {#each menuItem as item }
-            <a href={item.href}>{item.name}</a>
-        {/each}
-    </nav>
-<section id="hero-setion" class="hero-apresentation bg-dark h-screen overflow-hidden flex-col flex items-center justify-center w-full">
-    <div class="hero__text pt_br absolute z-50 items-center flex flex-col ">
-        <h1 class="main_title text-2xl text-light">RODY</h1>
+<section id="about-setion" class="hero-apresentation min-h-screen sticky top-[2px] relative bg-dark-second  flex-col flex items-center justify-center w-full">
+    <div class="hero__text pt_br absolute z-30 min-h-screen bg-dark-second  items-center flex flex-col ">
+        <h1 class="hero_text text-hero text-2xl text-light font-climate border-r-1 border-l-1 h-screen border-light/20 p-2 ">RODY</h1>
+        <article id="whoami" class="w-full absolute mt-100 p-4 flex flex-col h-200">'
+            <div class="bg-dark-second border-1 border-dark text-center text-light font-black -mt-6 ">
+                whoami
+            </div>
+            <section class=" bg-black text-light  w-full h-screen">
+                <div>
+                    <h1 class="text-4xl">LET’S BRING YOUR IDEA TO LIFE_</h1>
+                </div>
+            </section>
+        </article>
     </div>
 </section>
