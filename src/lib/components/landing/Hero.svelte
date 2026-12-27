@@ -1,4 +1,4 @@
-<script>
+<script lang="ts">
     import bgCanvas from "#lib/assets/backgrounds/background_canvas.svg";
 </script>
 
