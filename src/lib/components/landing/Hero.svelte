@@ -32,8 +32,8 @@
 </div>
 </section>
 <section id="hero-section" class="hero-apresentation relative bg-dark h-screen overflow-hidden flex-col flex items-center justify-center w-full">
-    <img class="z-30  h-100 floating mt-10" src={RodyBrand} alt="">
-    <section id="projects" class="ring-stage hidden lg:flex z-20 absolute scale-120 inset-x-0 top-34 h-[16vw] overflow-hidden">
+    <img class="z-30  h-50 lg:h-100 floating mt-10" src={RodyBrand} alt="">
+    <section id="projects" class="ring-stage  z-20 absolute lg:-mt-50 -mt-30 scale-200 lg:scale-120 inset-x-0 h-[16vw] overflow-hidden">
         <div class="ring-3d hover:[animation-play-state:paused]" style="--total: {cards.length}">
             {#each cards as project, i}
                 <a href={project.href} class="ring-card flex w-[10.5vw] h-[6.2vw]" style="--i: {i}">
@@ -42,5 +42,5 @@
             {/each}
         </div>
     </section>
-
+    <p class="text-light lg:hidden flex">AN OCEAN OF IDEAS.</p>
 </section>

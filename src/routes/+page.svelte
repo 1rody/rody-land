@@ -5,7 +5,7 @@
 </script>
 
 <Navigation/>
-<main>
+<main class="relative">
     <Hero/>
     <About/>
 </main>

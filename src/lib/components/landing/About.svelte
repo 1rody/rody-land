@@ -2,7 +2,7 @@
 
 </script>
 
-<section id="about-setion" class="hero-apresentation min-h-screen sticky top-[2px] relative bg-dark-second  flex-col flex items-center justify-center w-full">
+<section id="about-setion" class="hero-apresentation min-h-screen h-screen sticky top-[2px] relative bg-dark-second  flex-col flex items-center justify-center w-full">
     <div class="hero__text pt_br absolute z-30 min-h-screen bg-dark-second  items-center flex flex-col ">
         <h1 class="hero_text text-hero text-2xl text-light font-climate border-r-1 border-l-1 h-screen border-light/20 p-2 ">RODY</h1>
         <article id="whoami" class="w-full absolute mt-100 p-4 flex flex-col h-200">'
