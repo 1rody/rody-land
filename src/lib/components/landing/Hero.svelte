@@ -1,10 +1,14 @@
 <script lang="ts">
+
+//projects showcase
     import bgo1 from "#lib/assets/backgrounds/projects/Unseen.png";
-        import bgo2 from "#lib/assets/backgrounds/projects/arkhan.png";
-            import bgo3 from "#lib/assets/backgrounds/projects/coffee.png";
-                import bgo4 from "#lib/assets/backgrounds/projects/karasuBanner.png";
+    import bgo2 from "#lib/assets/backgrounds/projects/arkhan.png";
+    import bgo3 from "#lib/assets/backgrounds/projects/coffee.png";
+    import bgo4 from "#lib/assets/backgrounds/projects/karasuBanner.png";
+
+
     import bgCanvas from "#lib/assets/backgrounds/background_canvas.svg"
-    import RodyBrand from "#lib/assets/icons/rodyBrand.svg";
+    import RodyBrand from "#lib/assets/icons/RodyLogo-glow.svg";
 
     const projects = [
         { bg: bgo1, href: "/projects/01" },
@@ -28,17 +32,15 @@
 </div>
 </section>
 <section id="hero-section" class="hero-apresentation relative bg-dark h-screen overflow-hidden flex-col flex items-center justify-center w-full">
-    <img class="z-30 dark:invert-100  h-100 floating mt-40" src={RodyBrand} alt="">
-    <div class="z-20 absolute -bottom-3 w-full">
-        <img src={bgCanvas} alt="">
-    </div>
+    <img class="z-30  h-100 floating mt-10" src={RodyBrand} alt="">
     <section id="projects" class="ring-stage hidden lg:flex z-20 absolute scale-120 inset-x-0 top-34 h-[16vw] overflow-hidden">
         <div class="ring-3d hover:[animation-play-state:paused]" style="--total: {cards.length}">
             {#each cards as project, i}
-                <a href={project.href} class="ring-card flex w-[10.5vw] h-[6.2vw] border-1 border-light" style="--i: {i}">
+                <a href={project.href} class="ring-card flex w-[10.5vw] h-[6.2vw]" style="--i: {i}">
                     <img class="size-full object-cover" src={project.bg} alt="">
                 </a>
             {/each}
         </div>
     </section>
+
 </section>
