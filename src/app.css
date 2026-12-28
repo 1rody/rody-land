@@ -1,18 +1,21 @@
 
 @import url("https://fonts.googleapis.com/css2?family=Climate+Crisis:YEAR@1979..2050&display=swap");
+@import '@fontsource-variable/jetbrains-mono';
+
 @import "tailwindcss";
 
 @theme {
 
     /*theme colors */
 
-  --color-light: #f8f8f8;
-  --color-dark: #000;
-  --color-dark-second: #212121;
+    --color-light: #f8f8f8;
+    --color-dark: #000;
+    --color-dark-second: #212121;
     /* scale text */
     --text-hero: 18vw;
 
     /*font theme */
+    --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
     --font-climate: "Climate Crisis", sans-serif;
 }
 
@@ -21,6 +24,17 @@ body {
     background-color: var(--color-dark-second);
 }
 
+/*animations and scroll anims */
+@keyframes hero-fall {
+  from { translate: 0 0; }
+  to   { translate: 0 var(--fall, 40vh); }
+}
+
+@utility hero-fall {
+  animation: hero-fall linear both;
+  animation-timeline: scroll(root block);
+  animation-range: 0vh 100vh;
+}
 @keyframes floating {
     0%, 50% {
         transform: translateY(0);

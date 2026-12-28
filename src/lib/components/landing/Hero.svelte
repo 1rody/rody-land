@@ -6,7 +6,6 @@
     import bgo3 from "#lib/assets/backgrounds/projects/coffee.png";
     import bgo4 from "#lib/assets/backgrounds/projects/karasuBanner.png";
 
-
     import bgCanvas from "#lib/assets/backgrounds/background_canvas.svg"
     import RodyBrand from "#lib/assets/icons/RodyLogo-glow.svg";
 
@@ -18,7 +17,8 @@
     ];
 
     const cards = Array.from({ length: 20 }, (_, i) => projects[i % projects.length]);
-
+    let track: HTMLElement;
+    let card: HTMLElement;
 </script>
 
 
@@ -31,7 +31,7 @@
     <div class="meteor m3"></div>
 </div>
 </section>
-<section id="hero-section" class="hero-apresentation relative bg-dark h-screen overflow-hidden flex-col flex items-center justify-center w-full">
+<section id="hero-section" class="hero-apresentation hero-fall relative bg-dark min-h-screen overflow-hidden flex-col flex items-center justify-center w-full">
     <img class="z-30  h-50 lg:h-100 floating mt-10" src={RodyBrand} alt="">
     <section id="projects" class="ring-stage  z-20 absolute lg:-mt-50 -mt-30 scale-200 lg:scale-120 inset-x-0 h-[16vw] overflow-hidden">
         <div class="ring-3d hover:[animation-play-state:paused]" style="--total: {cards.length}">
@@ -42,5 +42,4 @@
             {/each}
         </div>
     </section>
-    <p class="text-light lg:hidden flex">AN OCEAN OF IDEAS.</p>
 </section>

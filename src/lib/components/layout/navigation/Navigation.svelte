@@ -1,6 +1,11 @@
 <script>
     import RodyBrand from "#lib/assets/icons/rodyBrand.svg";
 
+
+    //comportamneto navigation
+        
+        let opened = $state(false);
+
         const menuItem = [
         {
             id: 1,
@@ -8,17 +13,17 @@
             href: "https://xyz",
         },
         {
-            id: 1,
+            id: 2,
             name: "projects",
-            href: "https://xyz",
+            href: "/projectGallery",
         },
         {
-            id: 1,
+            id: 3,
             name: "linkedin",
             href: "https://xyz",
         },
         {
-            id: 1,
+            id: 4,
             name: "resume",
             href: "https://xyz",
         },
@@ -26,8 +31,8 @@
 </script>
 <header id="navigation-primary-pc" class="absolute  lg:hidden flex w-full items-center  justify-center  z-50 px-2 py-5 ">
     <nav id="navbar" class="flex text-light w-full font-light gap-8 items-center  px-4 py-2 justify-between">
-        <a class="flex items-center text-md justify-center flex-nowrap " href="/">R\</a>
-        <button>MENU</button>
+        <a class="flex items-center text-md justify-center flex-nowrap font-black" href="/">R\</a>
+        <button class="menu_open hover:bg-light duration-200 hover:text-dark active:bg-light active:scale-105 active:text-dark">MENU</button>
     </nav>
 </header>
 <header id="navigation-primary-pc" class="absolute  hidden lg:flex flex w-full items-center  justify-center  z-50 px-2 py-5 ">
