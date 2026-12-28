@@ -12,8 +12,8 @@
     --color-dark: #000;
     --color-dark-second: #212121;
     /* scale text */
-    --text-hero: 18vw;
-
+    --text-hero: 19vw;
+    --spacing-gutter: clamp(1rem, 15vw - 2.5rem, 8rem);
     /*font theme */
     --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
     --font-climate: "Climate Crisis", sans-serif;
