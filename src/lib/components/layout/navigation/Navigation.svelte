@@ -2,8 +2,8 @@
     import RodyBrand from "#lib/assets/icons/rodyBrand.svg";
     import {Menu} from "@lucide/svelte";
 
-    import hoverSound from '$lib/assets/sounds/hover.mp3';
-    import swooshSound from '$lib/assets/sounds/swoosh.mp3';
+    import hoverSound from '#lib/assets/sounds/hover.mp3';
+    import swooshSound from '#lib/assets/sounds/swoosh.mp3';
 
     //comportamneto navigation
 
