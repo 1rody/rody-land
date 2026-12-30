@@ -10,9 +10,9 @@
 
     --color-light: #f8f8f8;
     --color-dark: #000;
-    --color-dark-second: #212121;
+    --color-dark-second: #0E0E0E;
     /* scale text */
-    --text-hero: 19vw;
+    --text-hero: 15vw;
     --spacing-gutter: clamp(1rem, 15vw - 2.5rem, 8rem);
     /*font theme */
     --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;

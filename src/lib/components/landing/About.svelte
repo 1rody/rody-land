@@ -7,10 +7,10 @@
 <section id="about-setion" class="hero-apresentation min-h-screen relative  flex-col flex items-center justify-center w-full">
         <img src={TransitionIsland} class=" relative z-35 w-full " alt="From project showcase space to the stone island">
         <div class="flex flex-col items-center justify-center  bg-dark-second ">
-        <h1 class="hero_text text-hero/none text-light/4 font-climate mt-10 ">RODY</h1>
-        <p class="text-light/40 relative ">WELCOME TO MY LAND ON WEB</p>
-        <p class="text-light/40 relative ">JAVA - NEXTJS - TYPESCRIPT - SVELTE - REACT - ANGULAR - FIGMA - TAILWINDCSS</p>
-        <article id="whoami" class="lg:max-w-3/3  lg:min-h-screen relative  lg:px-gutter lg:py-10 p-4 flex flex-col">'
+        <p class="text-light/40 relative text-center  mt-30">WELCOME TO MY LAND ON WEB</p>
+        <p class="text-light/40 relative text-center ">JAVA - NEXTJS - TYPESCRIPT - SVELTE - REACT - ANGULAR - FIGMA - TAILWINDCSS</p>
+        <h1 class="hero_text text-hero/none text-light/4 font-climate ">RODY</h1>
+        <article id="whoami" class="lg:max-w-3/4  lg:min-h-screen relative  lg:px-gutter lg:py-4 p-4 flex flex-col">'
             <div class="bg-dark/30 border-1 border-dark text-center text-light font-black -mt-6 ">
                 whoami.bash
             </div>
