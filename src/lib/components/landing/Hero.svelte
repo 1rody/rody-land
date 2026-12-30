@@ -1,24 +1,5 @@
 <script lang="ts">
 
-//projects showcase
-    import bgo1 from "#lib/assets/backgrounds/projects/Unseen.png";
-    import bgo2 from "#lib/assets/backgrounds/projects/arkhan.png";
-    import bgo3 from "#lib/assets/backgrounds/projects/coffee.png";
-    import bgo4 from "#lib/assets/backgrounds/projects/karasuBanner.png";
-
-    import bgCanvas from "#lib/assets/backgrounds/background_canvas.svg"
-    import RodyBrand from "#lib/assets/icons/RodyLogo-glow.svg";
-
-    const projects = [
-        { bg: bgo1, href: "/projects/01" },
-        { bg: bgo2, href: "/projects/02" },
-        { bg: bgo3, href: "/projects/03" },
-        { bg: bgo4, href: "/projects/04" },
-    ];
-
-    const cards = Array.from({ length: 20 }, (_, i) => projects[i % projects.length]);
-    let track: HTMLElement;
-    let card: HTMLElement;
 </script>
 
 
@@ -31,15 +12,9 @@
     <div class="meteor m3"></div>
 </div>
 </section>
-<section id="hero-section" class="hero-apresentation hero-fall relative bg-dark min-h-screen overflow-hidden flex-col flex items-center justify-center w-full">
-    <img class="z-30  h-50 lg:h-100 floating mt-10" src={RodyBrand} alt="">
-    <section id="projects" class="ring-stage  z-20 absolute lg:-mt-50 -mt-30 scale-200 lg:scale-120 inset-x-0 h-[16vw] overflow-hidden">
-        <div class="ring-3d hover:[animation-play-state:paused]" style="--total: {cards.length}">
-            {#each cards as project, i}
-                <a href={project.href} class="ring-card flex w-[10.5vw] h-[6.2vw]" style="--i: {i}">
-                    <img class="size-full object-cover" src={project.bg} alt="">
-                </a>
-            {/each}
-        </div>
-    </section>
+<section id="hero-section" class="hero-apresentation hero-fall relative justify-center bg-dark min-h-screen overflow-hidden flex-col flex  w-full">
+    <div class="phrase-container font-inter lg:p-10  flex flex-col gap-10">
+            <h1 class=" z-40 text-hero/none font-black text-light">TRANSFORMING <br>IDEAS IN WEB <span class="border-1">SYSTEMS</span> </h1>
+            <h1 class=" text-right z-40 text-hero/none font-black text-light">USING <span class="border-1">SOFTWARE</span> <br> ENGENIRENING SKILLS <br> AND <span class="border-1">DESIGN</span>.</h1>
+    </div>
 </section>

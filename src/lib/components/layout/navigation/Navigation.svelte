@@ -108,18 +108,12 @@
 <header id="navigation-primary-pc" class="absolute  hidden lg:flex flex w-full items-center  justify-center  z-50 px-2 py-5 ">
     <nav id="navbar" class="flex text-light w-full font-light gap-8 items-center  px-4 py-2 justify-between">
         <a class="flex items-center text-md justify-center flex-nowrap " href="/">RODY.LAND</a>
+        {#each menuItem as item}
+            <a class="duration-200 hover:scale-130" href={item.href}>{item.name}</a>
+        {/each}
         <div class="flex px-4 gap-4">
             <p>[/]</p>
             <p>FRONT-END AND UI/UX DESIGNER</p>
-            <button  onmouseenter={() => isOpen = true} aria-label="open menu" ><Menu class="text-white duration-200 transform {isOpen ? 'translate-x-0' : 'translate-x-full'} " /></button>
         </div>
     </nav>
 </header>
-<footer id="navigation-primary-pc" class="fixed hidden lg:flex w-full items-center  justify-center hover:opacity-100 duration-200 -bottom-2 opacity-2 z-50 px-2 py-5 ">
-    <nav id="navbar" class="flex text-dark border-1 bg-light gap-8 items-center  px-4 py-2 justify-between">
-        <a class="flex items-center text-2xl justify-center flex-nowrap font-black" href="/">R\</a>
-        {#each menuItem as item }
-            <a class=" hover:bg-light hover:text-dark duration-200 hover:scale-110" href={item.href}>{item.name}</a>
-        {/each}
-    </nav>
-</footer>

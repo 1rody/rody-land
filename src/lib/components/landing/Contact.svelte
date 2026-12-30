@@ -85,6 +85,6 @@
                     </details>
                 {/each}
             </div>
-            <h1 class="hero_text text-hero/none text-light/4 font-climate lg:mt-40 ">RODY</h1>
+            <h1 class="hero_text text-watermark/none text-light/4 font-climate lg:mt-40 ">RODY</h1>
         </div>
 </section>
