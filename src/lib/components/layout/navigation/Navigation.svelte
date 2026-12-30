@@ -2,6 +2,9 @@
     import RodyBrand from "#lib/assets/icons/rodyBrand.svg";
     import {Menu} from "@lucide/svelte";
 
+    import hoverSound from '$lib/assets/sounds/hover.mp3';
+    import swooshSound from '$lib/assets/sounds/swoosh.mp3';
+
     //comportamneto navigation
 
     let isOpen = $state(false);
@@ -11,12 +14,12 @@
     }
 
     const playHover = () => {
-        const audio = new Audio("/assets/sounds/hover.mp3"); 
+        const audio = new Audio(hoverSound); 
         audio.volume = 0.2;
         audio.play().catch(() => {});
     };
     const playSwoosh = () => {
-        const audio = new Audio("/assets/sounds/swoosh.mp3"); 
+        const audio = new Audio(swooshSound); 
         audio.volume = 0.1;
         audio.play().catch(() => {});
     };
