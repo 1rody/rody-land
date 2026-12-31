@@ -4,7 +4,7 @@
 </script>
 
 
-<section id="about-setion" class="hero-apresentation min-h-screen bg-dark-second sticky top-[4px] relative -mt-30 flex-col flex items-center justify-center w-full">
+<section id="about-setion" class="hero-apresentation min-h-screen bg-dark-second lg:sticky top-[4px] relative -mt-30 flex-col flex items-center justify-center w-full">
         <article id="whoami" class="lg:max-w-4/4  mt-20 lg:mt-10 lg:min-h-screen relative  lg:px-gutter lg:py-4 p-4 flex flex-col">'
             <div class="bg-dark/30 border-1 border-dark text-center text-light font-black -mt-6 ">
                 whoami.bash

@@ -14,7 +14,7 @@
     --color-dark-second: #0E0E0E;
     /* scale text */
     --text-hero: 7vw;
-    --text-watermark: 15vw;
+    --text-watermark: 25vw;
     --spacing-gutter: clamp(1rem, 15vw - 2.5rem, 8rem);
     /*font theme */
     --font-inter: "Inter Variable", sans-serif;
