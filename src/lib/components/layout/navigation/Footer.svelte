@@ -52,17 +52,11 @@
   let sending = $state(false);
 </script>
 
-<footer id="footer" class="projects_section overflow-hidden bg-dark-second min-h-screen flex flex-col relative z-45 w-full items-center justify-center">
-        <div class="flex w-full items-center lg:mb-30 justify-center bg-dark-second flex-col">
+<footer id="footer" class="projects_section overflow-hidden  bg-light min-h-screen flex flex-col relative z-45 w-full items-center justify-center">
+        <div class="flex w-full items-center lg:mb-30 justify-center bg-light flex-col">
+            <h1 class="hero_text text-watermark/none text-dark/4 font-climate ">RODY</h1>
                 {#each fields as field}
-                    <details class="border-b-1 border-t-1 lg:flex hidden  relative z-40 w-full text-light border-light/10">
-                        <summary class="lg:text-2xl text-lg p-4 font-black">{field.summary}</summary>
-                        <p class="p-4 text-lg font-mono">{@html field.details}</p>
-                    </details>
-                {/each}
-            <h1 class="hero_text text-watermark/none text-light/4 font-climate ">RODY</h1>
-                {#each fields as field}
-                    <details class="border-b-1 border-t-1 lg:hidden flex  relative z-40 w-full text-light border-light/10">
+                    <details class="border-b-1 border-t-1  z-40 w-full text-dark border-dark/10">
                         <summary class="lg:text-2xl text-lg p-4 font-black">{field.summary}</summary>
                         <p class="p-4 text-lg font-mono">{@html field.details}</p>
                     </details>

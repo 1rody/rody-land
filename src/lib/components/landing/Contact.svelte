@@ -5,8 +5,8 @@
   let sending = $state(false);
 </script>
 
-<section id="projects" class="projects_section overflow-hidden bg-dark-second min-h-screen flex flex-col relative z-45 w-full items-center justify-center">
-        <div class="flex w-full lg:w-3/4 items-center lg:mb-30 justify-center bg-dark-second flex-col">
+<section id="projects" class="projects_section overflow-hidden  min-h-screen flex flex-col relative z-45 w-full items-center justify-center">
+        <div class="flex w-full lg:w-3/4 items-center lg:mb-30 justify-center flex-col">
             <div class="flex w-full items-center justify-center flex-col gap-3">
                 <form class="flex w-full  p-15 border-1 border-white/10 flex-col gap-3" method="POST" use:enhance={() => {
                         sending = true;    

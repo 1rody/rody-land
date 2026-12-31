@@ -4,7 +4,7 @@
 </script>
 
 
-<section id="about-setion" class="hero-apresentation min-h-screen bg-dark-second lg:sticky top-[4px] relative -mt-30 flex-col flex items-center justify-center w-full">
+<section id="about-setion" class="hero-apresentation min-h-screen  flex-col flex items-center justify-center w-full">
         <article id="whoami" class="lg:max-w-4/4  mt-20 lg:mt-10 lg:min-h-screen relative  lg:px-gutter lg:py-4 p-4 flex flex-col">'
             <div class="bg-dark/30 border-1 border-dark text-center text-light font-black -mt-6 ">
                 whoami.bash
@@ -18,6 +18,7 @@
                         I care about building simple, fast pages that work well on any screen and communicate clearly. My main stack is Next.js and React, but I also enjoy using Svelte when the project benefits from it. I spend most of my time refining interfaces, improving performance, and turning ideas into clean, usable products.
                         Currently working on personal projects and experiments. From landing pages to small apps. You can check my resume or jump straight to the projects section below.
                     </p>
+                    <a class="border-1 w-fit" href="/whoami">Check more informations about me! clicking here</a>
                 </div>
                 <div class="lg:max-w-1/2 flex flex-col items-center justify-center gap-5 p-5">
                     <img src={StackBox} alt="Eu utilizo nextjs, typescript, java, javascript, angular js (estudando) e svelte para criar sistemas web!">
