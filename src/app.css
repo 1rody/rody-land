@@ -13,15 +13,20 @@
     --color-dark: #000;
     --color-dark-second: #0E0E0E;
     /* scale text */
-    --text-hero: 7vw;
+    --text-hero: 6vw;
     --text-watermark: 25vw;
     --spacing-gutter: clamp(1rem, 15vw - 2.5rem, 8rem);
     /*font theme */
     --font-inter: "Inter Variable", sans-serif;
     --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
     --font-climate: "Climate Crisis", sans-serif;
-}
 
+
+}
+  /*aurora */
+:root {
+  --aurora: radial-gradient(ellipse 95% 75% at 0% 0%, #4a3226, #24433d 55%, #16303d 75%, transparent), #000000;
+}
 
 body {
     background-color: var(--color-dark);

@@ -6,10 +6,10 @@
 
 <section id="about-setion" class="hero-apresentation min-h-screen  flex-col flex items-center justify-center w-full">
         <article id="whoami" class="lg:max-w-4/4  mt-20 lg:mt-10 lg:min-h-screen relative  lg:px-gutter lg:py-4 p-4 flex flex-col">'
-            <div class="bg-dark/30 border-1 border-dark text-center text-light font-black -mt-6 ">
+            <div class="bg-dark-second border-1 border-light/20 text-center text-light font-black -mt-6 ">
                 whoami.bash
             </div>
-            <section class=" bg-black w-fit text-light flex lg:text-left min-h-220  p-4 text-center flex-wrap lg:items-center lg:justify-center">
+            <section class=" bg-black border-1 border-light/20  w-fit text-light flex lg:text-left min-h-220  p-4 text-center flex-wrap lg:items-center lg:justify-center">
                 <div class="lg:max-w-1/2 flex flex-col font-mono gap-5 p-2">
                     <p class="lg:text-md">Rodolfo Rocha Falcao - Software engenierr</p>
                     <h1 class="lg:text-3xl  text-2xl">LET’S BRING YOUR IDEA TO LIFE_</h1>
